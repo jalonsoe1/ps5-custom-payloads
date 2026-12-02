@@ -1,0 +1,12 @@
+{
+  "name": "PS5 MVFG",
+  "payloads": [
+    {
+      "name": "PS5 MVFG (Auto)",
+      "description": "Generación de fotogramas automática al iniciar juegos",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/latest/download/auto-baseps5.elf",
+      "author": "Swordpdf",
+      "version": "latest"
+    }
+  ]
+}
